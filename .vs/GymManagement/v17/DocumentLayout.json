@@ -1,0 +1,513 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GymManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\vnpaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\vnpaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\lichtapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\lichtapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\services\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\services\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\goitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\goitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\goitapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\goitapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\hoiviengoitapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\hoiviengoitapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\hoiviengoitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\hoiviengoitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\lichtap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\lichtap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\calamvieccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\calamvieccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\dtos\\googleloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\dtos\\googleloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\calamviec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\calamviec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\gymmanagement.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\gymmanagement.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\hoiviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\hoiviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\hoivien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\hoivien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\dtos\\re.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\dtos\\re.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\chamcongnhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\chamcongnhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\controllers\\checkinhoiviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\controllers\\checkinhoiviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|d:\\gymmanagement\\gymmanagement\\models\\chamcongnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FEB87F-F414-4138-ACA3-614E1EBC3E9F}|GymManagement\\GymManagement.csproj|solutionrelative:gymmanagement\\models\\chamcongnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VnpayController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\VnpayController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\VnpayController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\VnpayController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\VnpayController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAA3wFYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T17:01:41.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GymManagement\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GymManagement\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwDAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T05:55:18.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VnPayLibrary.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Services\\VnPayLibrary.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Services\\VnPayLibrary.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Services\\VnPayLibrary.cs",
+              "RelativeToolTip": "GymManagement\\Services\\VnPayLibrary.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowEUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T07:21:41.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LichTapController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\LichTapController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\LichTapController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\LichTapController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\LichTapController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:05:08.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LichTap.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\LichTap.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\LichTap.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\LichTap.cs",
+              "RelativeToolTip": "GymManagement\\Models\\LichTap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T14:44:56.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GymManagement.http",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\GymManagement.http",
+              "RelativeDocumentMoniker": "GymManagement\\GymManagement.http",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\GymManagement.http",
+              "RelativeToolTip": "GymManagement\\GymManagement.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-23T09:29:08.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\NhanVien.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\NhanVien.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\NhanVien.cs",
+              "RelativeToolTip": "GymManagement\\Models\\NhanVien.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwB4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T00:56:19.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "re.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\DTOs\\re.cs",
+              "RelativeDocumentMoniker": "GymManagement\\DTOs\\re.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\DTOs\\re.cs",
+              "RelativeToolTip": "GymManagement\\DTOs\\re.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T02:51:48.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAIBJwIIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:24:43.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NguoiDung.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\NguoiDung.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\NguoiDung.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\NguoiDung.cs",
+              "RelativeToolTip": "GymManagement\\Models\\NguoiDung.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:08:29.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NguoiDungController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\NguoiDungController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\NguoiDungController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\NguoiDungController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\NguoiDungController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwHYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:09:42.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GoiTap.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\GoiTap.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\GoiTap.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\GoiTap.cs",
+              "RelativeToolTip": "GymManagement\\Models\\GoiTap.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:19:20.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GoiTapController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\GoiTapController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\GoiTapController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\GoiTapController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\GoiTapController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAkwH8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T07:11:19.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HoiVienController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\HoiVienController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\HoiVienController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\HoiVienController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\HoiVienController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwEAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T16:39:06.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HoiVienGoiTapController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\HoiVienGoiTapController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\HoiVienGoiTapController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\HoiVienGoiTapController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\HoiVienGoiTapController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwFQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T07:17:21.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CheckinHoiVienController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\CheckinHoiVienController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\CheckinHoiVienController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\CheckinHoiVienController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\CheckinHoiVienController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T07:13:40.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ChamCongNhanVienController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\ChamCongNhanVienController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\ChamCongNhanVienController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\ChamCongNhanVienController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\ChamCongNhanVienController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:52:35.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CaLamViecController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\CaLamViecController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\CaLamViecController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\CaLamViecController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\CaLamViecController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:58:52.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Program.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Program.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Program.cs",
+              "RelativeToolTip": "GymManagement\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAF4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T09:49:02.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "GymManagement\\appsettings.json",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\appsettings.json",
+              "RelativeToolTip": "GymManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-02T10:03:31.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "GymManagement\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAAACsBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:32:01.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GoogleLoginRequest.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\DTOs\\GoogleLoginRequest.cs",
+              "RelativeDocumentMoniker": "GymManagement\\DTOs\\GoogleLoginRequest.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\DTOs\\GoogleLoginRequest.cs",
+              "RelativeToolTip": "GymManagement\\DTOs\\GoogleLoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T16:17:54.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "GymManagement\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "GymManagement\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T17:20:11.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThanhToan.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\ThanhToan.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\ThanhToan.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\ThanhToan.cs",
+              "RelativeToolTip": "GymManagement\\Models\\ThanhToan.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:21:19.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ChamCongNhanVien.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\ChamCongNhanVien.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\ChamCongNhanVien.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\ChamCongNhanVien.cs",
+              "RelativeToolTip": "GymManagement\\Models\\ChamCongNhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T09:05:57.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HoiVienGoiTap.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\HoiVienGoiTap.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\HoiVienGoiTap.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\HoiVienGoiTap.cs",
+              "RelativeToolTip": "GymManagement\\Models\\HoiVienGoiTap.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAxwBEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T07:17:00.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Controllers\\NhanVienController.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "GymManagement\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:41:59.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CaLamViec.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\CaLamViec.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\CaLamViec.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\CaLamViec.cs",
+              "RelativeToolTip": "GymManagement\\Models\\CaLamViec.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T16:52:21.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HoiVien.cs",
+              "DocumentMoniker": "D:\\GymManagement\\GymManagement\\Models\\HoiVien.cs",
+              "RelativeDocumentMoniker": "GymManagement\\Models\\HoiVien.cs",
+              "ToolTip": "D:\\GymManagement\\GymManagement\\Models\\HoiVien.cs",
+              "RelativeToolTip": "GymManagement\\Models\\HoiVien.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA6wAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T16:51:01.919Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
